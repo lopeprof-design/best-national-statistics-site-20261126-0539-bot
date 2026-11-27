@@ -52,6 +52,12 @@ function renderProvinces() {
   body.innerHTML = list.length
     ? provinceRows(list)
     : '<tr><td colspan="4">Tidak ada provinsi yang cocok dengan pencarian.</td></tr>';
+  const count = document.getElementById('province-count');
+  if (count) {
+    count.textContent = list.length === PROVINCES.length
+      ? `Menampilkan ${PROVINCES.length} provinsi terbesar.`
+      : `Menampilkan ${list.length} dari ${PROVINCES.length} provinsi.`;
+  }
 }
 
 function wireProvinces() {

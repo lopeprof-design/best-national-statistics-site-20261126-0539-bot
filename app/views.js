@@ -153,6 +153,7 @@ export function provincesView() {
       </div>
       <table id="province-table"><thead><tr><th>Provinsi</th><th>Ibu kota</th><th>Penduduk (juta)</th><th>Kepadatan (jiwa/km²)</th></tr></thead>
       <tbody></tbody></table>
+      <p class="source" id="province-count"></p>
       <p class="source">Sumber: BPS, Estimasi Penduduk Pertengahan 2024.</p>
     </section>`;
 }
